@@ -1,3 +1,4 @@
+<img width="4213" height="6909" alt="diagram (1)" src="https://github.com/user-attachments/assets/c98d9b6a-99eb-4cfc-9d31-1266f0dafb7d" />
 # DocuMind Research Lab
 
 A Streamlit RAG application and vector-index benchmarking workbench. Users can upload PDF, TXT, MD, and DOCX files, build Flat / IVF / HNSW indexes, ask document-grounded questions, and benchmark retrieval.
